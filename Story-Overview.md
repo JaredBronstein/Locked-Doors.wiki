@@ -1,4 +1,4 @@
-Location
+**Location**
 
 The Machen Estate is old, almost as old as the woods which surround it. Its walls are firm in the way that only an old home can be. The stones and slabs which comprise the foundation, while mossed and molded and cracked, are utterly representative of the sense of quiet, contemplative atmosphere under which the property is steeped. All the original metal within its walls are of copper, tin or some mixture therin. By some strange fluke, no iron exists upon the property’s ancient architecture.
 
@@ -10,39 +10,39 @@ Almost everything is rounded. Moving from room to room feels less like embarking
 
 The main bedroom is completed. The foyer is in construction. The basement has scarcely begun, but the circle has most certainly been disturbed.
 	
-Main Characters
+**Main Characters**
 
-Ivana Lewis-Jones
+_Ivana Lewis-Jones_
 
 The mother of Elizabeth and Scarlett and wife to Robert. She is an adept artist who works primarily on repainting and refinishing much of the building’s original colors. 
 
-Robert Lewis-Jones
+_Robert Lewis-Jones_
 
 Father of Elizabeth and Scarlett, Ivana’s Husband. Robert is the handyman, repairing and restoring to this best ability. All of the tools are his.
 
-Elizabeth Lewis-Jones
+_Elizabeth Lewis-Jones_
 
 The eldest daughter (10-11 years old) in the family, Elizabeth is inquisitive and curious. She has an affinity for puzzles and logic pieces, such as nonograms and sudoku. She spends a lot of time exploring the house, reading the old books, and writing much of what she sees in her diary. If the story wasn’t already told, she would be the protagonist. She is the first person aware of the fae infestation and the last person profoundly affected. Her observational skills are impressive.
 
 Initially reading about the ‘legendary’ aspects of the house, she leaves the fae small offerings, less out of real belief and more out of a sense of playful obligation. Her parents don’t pay it any mind. The fae don’t become hostile until after her offerings cease.
 
-Scarlett Lewis-Jones
+_Scarlett Lewis-Jones_
 
 The youngest daughter (1-year old at most). Scarlett is an infant during the entire story, Elizabeth takes care of her while her parents work. When the offerings cease and the crimes (iron, etc) become more severe, the fae eventually kidnap Scarlett and replace her with a changeling. In the end, Scarlett is returned when Elizabeth offers herself to the fae.
 
-The Fae
+_The Fae_
 
 Existing at the boundaries where mythological and real overlap, they are both graceful and bestial, soft-spoken and cruel. There is a dichotomy to their existence, a dependency that calls to mind the single-minded nature of an infant. Without aid, they are helpless, without what they want, they are thoughtless.
 
 By some pact made long before these newcomers arrived upon the Machen’s property, they can be sated by sacrifices. Milk and bread will do, though it will not sate them long and meaningfully. Animals do better, perhaps if the denizens of this forgotten place had left the errant dead creature upon their altar, things may have gone differently. However, in the absence of these sacrifices, the fae are little more than covetous beasts. In their desperation and cruelty, they snatch away the baby, Scarlett, from her crib.
 
-The Changeling
+_The Changeling_
 
 A changeling is a lie. A corporeal creature that replaced Scarlett when she was whisked away into the fae’s strange, ethereal world, it looks almost exactly like her. Upon closer inspection, however, it can be observed that this creature is cruel and gluttonous. It laughs at pain and misfortune and demands so much food from her mother and family that it nearly kills the former and tears apart the latter.
 
 Like all fae, the changeling is vulnerable to iron. Elizabeth eventually kills the changeling before embarking to retrieve the real Scarlett.
 
-Overarching Story:
+**Overarching Story:**
 
 The Lewis-Jones family moves into the Machen estate with their two daughters, Elizabeth and Scarlett. They have the intention of renovating the place and living there indefinitely. Since repairing a house is such hard work, Elizabeth, normally more exploratory and free-spirited, is tasked with caring for Scarlett. One way she initially gets her to sleep at night is reading from a series of old, dusted fairy tales she found inside the house.
 
