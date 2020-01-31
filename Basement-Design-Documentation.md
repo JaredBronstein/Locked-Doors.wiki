@@ -30,7 +30,8 @@ SOLVE PUZZLE BOX (Front door key)
 
 ***
 
-**Walkthrough: **
+
+**Walkthrough:**
 
 Entering from the upstairs, the player descends into the basement, which is darker and dirtier than the rest of the house. The sources of light are from a series of hanging bulbs, sunlight through a stained glass window, and small smatterings of luminescent moss.
 
@@ -61,7 +62,10 @@ The box is initially bolted and locked, so inserting the necessary piece isn’t
 	Find me.
 	
 The only thing in the room that qualifies is the wine. The key is in one of the bottles. Adding the piece to the puzzle box allows it to be solved, generating the key to the front door.
+
+***
 Asset list:
+
 Grandfather Clock
 Vanity
 Light
@@ -71,9 +75,11 @@ Altar
 Wine cabinet
 Wine
 Bookshelf
+***
+
 Puzzle Sets:
 
-Clock Puzzle:
+**Clock Puzzle:**
 
 Constraints: 
 
@@ -91,7 +97,7 @@ __________    __________   _1___2____   __________   __________
 _1_____3__    _____2____   __________   ________3_   __________
 
 
-Puzzle Box:
+**Puzzle Box:**
 
 Constraints:
 
