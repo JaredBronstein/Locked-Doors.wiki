@@ -10,7 +10,7 @@ And now, for the first time since this place was built, rooms are filled. The Le
 
 	The main bedroom is completed. The foyer is in construction. The basement has scarcely begun, but the circle has most certainly been disturbed.
 	
-Main Characters:
+Main Characters
 
 Ivana Lewis-Jones
 
