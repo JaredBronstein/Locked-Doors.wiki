@@ -1,21 +1,29 @@
 Level Overview:
 
-The basement is the third and final room that the player enters. Unlike the bedroom, which is neat and tidy, or the foyer, which is ornate and in varying levels of reconstruction, the basement is in utter disarray. Everything is dusty and overgrown with moss and grass between the stone of the Machen estate
+The basement is the third and final room that the player enters. Unlike the bedroom, which is neat and tidy, or the foyer, which is ornate and in varying levels of reconstruction, the basement is in utter disarray. Everything is dusty and overgrown with moss and grass between the stone of the Machen estate.
 
-The central puzzle (the front door lock) is now half completed by this point in the game. Now that the player has the PIECE A to escape, they must find the PIECE B. This leads to an area that has been often alluded to within the game’s backstory and context but never seen.
+This is an area that has been often alluded to within the game’s backstory and context but never seen.
 
 Contrasting the open, clean bedroom and airy foyer, the basement is damp and overgrown. There are toolboxes and workbenches scattered around, but by and large, the original architecture is undisturbed. There are rat traps and poison, untouched, in every nook and cranny.
 
 There are 3 major puzzles that must be solved in this room, with 2 smaller, simple sections between each. They are, in order:
 
 Find the light-weight.
+
 Find the heavy-weight.
+
 SOLVE THE GRANDFATHER CLOCK (Vanity key)
+
 Find light note
+
 Repair light
+
 SOLVE LIGHT PUZZLE (Safe combo)
+
 Find puzzle mechanism
+
 Solve riddle
+
 SOLVE PUZZLE BOX (Front door key)
 
 Walkthrough: 
