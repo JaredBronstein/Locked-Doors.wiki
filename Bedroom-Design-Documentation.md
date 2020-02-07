@@ -10,6 +10,7 @@ Vent Puzzle:
 Painting puzzle:
 
 There is a locked drawer with a set of grey blocks beside the padlock by the west wall, which requires 3 numbers.
+
 ![](https://i.imgur.com/5gpvkHf.png)
 
 There are two important pieces of information to understanding how to get the code from this grey block
@@ -19,6 +20,7 @@ The first piece of information is on a large portrait of the room. While the blo
 ![](https://i.imgur.com/fjCURE1.png)
 
 The second piece of information is a small diagram on the table, indicating that RED = 5, YELLOW = 2 and BLUE = 4.
+
 ![](https://i.imgur.com/uQyLuSS.png)
 
 While yellow is immediately apparent, they must realize that the other two are obtained by combining the primary colors into their secondary counterparts. Purple is RED + BLUE, so the 2nd number is 9. Green is YELLOW + BLUE, so 6. This means the total code is 296.
