@@ -1,1 +1,1 @@
-Welcome to the Locked-Doors wiki!
+Welcome to the Locked-Doors wiki! Documentation to the left.
