@@ -99,8 +99,9 @@ _1_____3__    _____2____   __________   ________3_   __________
 
 **Puzzle Box:**
 
-Constraints:
-
-O and -|| cannot be added together unless O is to the left and -|| is to the immediate right.
+Due to a formatting error on Github, the puzzle box is fully explained in the following document:
 
 https://docs.google.com/document/d/11tv131cENty0lWfzHosRMQuNU3Db4KC0KNIHFovO3Hw/edit#
+
+
+(Written by Eric Lovelock)
