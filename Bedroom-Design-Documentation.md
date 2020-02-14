@@ -27,9 +27,10 @@ While yellow is immediately apparent, they must realize that the other two are o
 
 
 Bookshelf puzzle:
--player finds a bookshelf next to the bed containing many books
--some of the books have shapes on their spines
--player adds missing book they found in the (fireplace or wardrobe)
+-player finds a bookshelf next to the bed containing many books.
+-There are 4 books which stand out. On their spines are a circle, triangle, pentagon and hexagon.
+-the player adds missing book they found in the (fireplace or wardrobe). This book has a square.
+-The books are scrambled, but the hexagon is last.
 -to solve the puzzle, the player must arrange the books in order of how many sides the shapes have (For example: a circle has no sides, so it would go first, followed by a triangle, square, etc.)
 -upon solving the puzzle, a drawer in the bookshelf that was previously locked will unlock
 -inside the drawer, the player will find a book of nonogram puzzles
