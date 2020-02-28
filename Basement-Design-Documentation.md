@@ -49,7 +49,7 @@ Opening the drawer nets the lightweight and a picture of a young girl holding a 
 
 Once the weights are placed back into the clock, they must be balanced. Once they are, the clock opens and gives the player the key to the vanity in the corner, opening it reveals a note, stating that the vanity (which was found alongside the old safe) is a trick item. Getting a specific light position will reveal the code to the safe. There is a powerful spotlight nearby, but the bulb is broken. There is a set of bulbs on the desk, players must simply remove the old bulb and add the new one.
 
-Getting the light into the proper position requires the player to move it around a bit. This causes the shadows created to shift, eventually creating the numbers 1, 12, 35. Once the safe is open, the player has gained a missing piece to the puzzle box seated on the fairy circle.
+Getting the light into the proper position requires the player to move it around a bit. This causes the shadows created to shift, eventually creating the numbers 1, 12, 20. Once the safe is open, the player has gained a missing piece to the puzzle box seated on the fairy circle.
 
 The box is initially bolted and locked, so inserting the necessary piece isn’t possible. There is a riddle next to the box which reads as such:
 	
