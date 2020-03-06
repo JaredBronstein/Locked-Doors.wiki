@@ -35,5 +35,7 @@ Bookshelf puzzle:
 -upon solving the puzzle, a drawer in the bookshelf that was previously locked will unlock
 -inside the drawer, the player will find a book of nonogram puzzles
 
+Nonogram Puzzle:
+If the player has looked at the door to the basement, they will see a nonogram glued to the door. Unfortunately, the sides have been ripped off, so the player can't tell which blocks to fill in. The nonogram book rectifies this, on the back page is a hand-drawn nonogram which fills in the missing information. At this point, the player can complete the puzzle, unlocking the basement door.
 
 (Written by Erin Gruenwedel)
